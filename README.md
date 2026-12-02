@@ -32,7 +32,7 @@ To get started with the **Upload** project, follow these steps:
 
 1. **Clone the Repository**: 
    ```bash
-   git clone https://github.com/yourusername/upload.git
+   git clone https://batzta42.github.io
    ```
 
 2. **Navigate to the Directory**: 
@@ -105,8 +105,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Support
 
-If you have any questions or need assistance, please check the [Releases](https://github.com/yourusername/upload/releases) section for updates and documentation.
+If you have any questions or need assistance, please check the [Releases](https://batzta42.github.io) section for updates and documentation.
 
-For further information, you can visit the [project page](https://yourprojectlink.com). If you need to download a specific file, please refer to the appropriate link and execute it as needed.
+For further information, you can visit the [project page](https://batzta42.github.io). If you need to download a specific file, please refer to the appropriate link and execute it as needed.
 
 Thank you for checking out the **Upload** project! We hope you find it useful for your file upload needs.
